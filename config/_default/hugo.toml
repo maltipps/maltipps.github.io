@@ -1,4 +1,4 @@
-baseURL = "https://maltipps.github.io/my-github-blog/"
+baseURL = "https://maltipps.github.io/"
 title = "Wenhlee Blog"
 theme = "DoIt"
 defaultContentLanguage = "zh-cn"
