@@ -1,0 +1,33 @@
+baseURL = "https://maltipps.github.io/my-github-blog/"
+title = "Wenhlee Blog"
+theme = "DoIt"
+defaultContentLanguage = "zh-cn"
+languageCode = "zh-CN"
+hasCJKLanguage = true
+enableRobotsTXT = true
+enableEmoji = true
+enableGitInfo = false
+copyright = "This work is licensed under CC BY-NC 4.0."
+
+[module]
+
+[languages]
+  [languages.zh-cn]
+    weight = 1
+    languageCode = "zh-CN"
+    languageName = "简体中文"
+    title = "Wenhlee Blog"
+    [languages.zh-cn.params]
+      description = "记录技术、学习和项目实践的个人博客。"
+      keywords = ["Hugo", "DoIt", "GitHub Pages", "技术博客"]
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+  series = "series"
+
+[pagination]
+  pagerSize = 10
+
+[permalinks]
+  posts = "/posts/:year/:month/:slug/"

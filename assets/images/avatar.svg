@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">Wenhlee Blog avatar</title>
+  <desc id="desc">A geometric W monogram for the Wenhlee Blog.</desc>
+  <rect width="240" height="240" rx="48" fill="#f6f2e8"/>
+  <circle cx="182" cy="58" r="24" fill="#e16f4d"/>
+  <path d="M52 66h28l25 89 29-89h24l29 89 25-89h26l-38 124h-28l-27-82-27 82H90L52 66z" fill="#17494d"/>
+  <path d="M50 190h140" stroke="#2f6f73" stroke-width="10" stroke-linecap="round"/>
+</svg>

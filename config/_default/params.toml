@@ -1,0 +1,168 @@
+title = "Wenhlee Blog"
+version = "0.4.X"
+description = "记录技术、学习和项目实践的个人博客。"
+keywords = ["Hugo", "DoIt", "GitHub Pages", "技术博客"]
+defaultTheme = "auto"
+gitRepo = "https://github.com/maltipps/my-github-blog"
+fingerprint = ""
+dateFormat = "2006-01-02"
+images = ["/apple-touch-icon.png"]
+mainSections = ["posts"]
+enablePWA = false
+license = '<a rel="license external nofollow noopener noreferrer" href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank">CC BY-NC 4.0</a>'
+
+[author]
+  name = "Wenhlee"
+  email = ""
+  link = "https://github.com/maltipps"
+  avatar = "/images/avatar.svg"
+
+[image]
+  cacheRemote = true
+  optimise = true
+
+[app]
+  title = "Wenhlee Blog"
+  noFavicon = false
+  svgFavicon = "/favicon.svg"
+  iconColor = "#2f6f73"
+  tileColor = "#2f6f73"
+
+[search]
+  enable = true
+  type = "fuse"
+  contentLength = 4000
+  placeholder = "搜索文章"
+  maxResultLength = 10
+  snippetLength = 60
+  highlightTag = "em"
+  absoluteURL = false
+  [search.fuse]
+    isCaseSensitive = false
+    minMatchCharLength = 2
+    findAllMatches = false
+    location = 0
+    threshold = 0.25
+    distance = 100
+    ignoreLocation = true
+    useExtendedSearch = false
+    ignoreFieldNorm = false
+
+[header]
+  themeChangeMode = "select"
+  [header.title]
+    logo = ""
+    name = "Wenhlee Blog"
+    pre = ""
+    post = ""
+    typeit = false
+
+[footer]
+  enable = true
+  custom = ''
+  hugo = true
+  hostedOn = '<a title="GitHub Pages" href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">GitHub Pages</a>'
+  copyright = true
+  author = true
+  since = 2026
+  icp = ""
+  license = '<a rel="license external nofollow noopener noreferrer" href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank">CC BY-NC 4.0</a>'
+
+[section]
+  paginate = 10
+  dateFormat = "01-02"
+  rss = 10
+  [section.recentlyUpdated]
+    enable = true
+    rss = true
+    days = 30
+    maxCount = 10
+
+[list]
+  paginate = 10
+  dateFormat = "01-02"
+  rss = 10
+
+[home]
+  rss = 10
+  [home.profile]
+    enable = true
+    gravatarEmail = ""
+    avatarURL = "/images/avatar.svg"
+    avatarLinkURL = "/about/"
+    title = "Wenhlee Blog"
+    subtitle = "写下技术实践、学习笔记和项目复盘。"
+    typeit = false
+    social = true
+    disclaimer = ""
+  [home.posts]
+    enable = true
+    paginate = 6
+    imagePreview = true
+
+[social]
+  GitHub = "maltipps"
+  RSS = true
+
+[page]
+  hiddenFromHomePage = false
+  hiddenFromSearch = false
+  twemoji = false
+  lightgallery = true
+  ruby = true
+  fraction = true
+  linkToMarkdown = false
+  linkToSource = "https://github.com/maltipps/my-github-blog/blob/main/content/{path}"
+  linkToEdit = "https://github.com/maltipps/my-github-blog/edit/main/content/{path}"
+  rssFullText = false
+  seriesNavigation = true
+  enableLastMod = true
+  enableWordCount = true
+  enableReadingTime = true
+
+  [page.instantpage]
+    enable = true
+  [page.outdatedArticleReminder]
+    enable = true
+    reminder = 180
+    warning = 365
+  [page.toc]
+    enable = true
+    keepStatic = false
+    auto = true
+  [page.code]
+    maxShownLines = 20
+    lineNos = true
+    wrap = false
+    header = true
+  [page.table]
+    sort = true
+  [page.header]
+    [page.header.number]
+      enable = false
+  [page.math]
+    enable = false
+    copyTex = true
+    mhchem = true
+    mathjax = false
+  [page.share]
+    enable = true
+    Facebook = false
+    HackerNews = true
+    Linkedin = false
+    Telegram = true
+    Twitter = true
+    Weibo = true
+    Weixin = ""
+    Whatsapp = false
+    Mastodon = false
+  [page.comment]
+    enable = false
+
+[seo]
+  image = "/apple-touch-icon.png"
+  thumbnailUrl = "/apple-touch-icon.png"
+
+[analytics]
+  [analytics.google]
+    id = ""
