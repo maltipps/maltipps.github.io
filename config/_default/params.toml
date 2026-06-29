@@ -92,13 +92,19 @@ license = '<a rel="license external nofollow noopener noreferrer" href="https://
     avatarLinkURL = "/about/"
     title = "Wenhlee Blog"
     subtitle = "写下技术实践、学习笔记和项目复盘。"
-    typeit = false
+    typeit = true
     social = true
     disclaimer = ""
   [home.posts]
     enable = true
     paginate = 6
     imagePreview = true
+
+[typeit]
+  speed = 100
+  cursorSpeed = 1000
+  cursorChar = "|"
+  duration = -1
 
 [social]
   GitHub = "maltipps"
